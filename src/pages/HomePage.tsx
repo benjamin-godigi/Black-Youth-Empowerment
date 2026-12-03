@@ -98,27 +98,27 @@ export function HomePage() {
     <div>
       {/* 1. Hero Section */}
       <section className="relative overflow-hidden bg-white">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-5 sm:py-16 lg:py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6 py-3.5 sm:py-16 lg:py-20">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-12 items-stretch">
-            <div className="lg:col-span-7 flex flex-col justify-center space-y-3.5 sm:space-y-6">
+            <div className="lg:col-span-7 flex flex-col justify-center space-y-2.5 sm:space-y-6">
               <p className="text-xs sm:text-sm font-semibold text-slate-600">
                 {t.hero.kicker}
               </p>
 
               <AnimatedHeadline
                 text={t.hero.headline}
-                className="font-display text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.12]"
+                className="font-display text-[26px] sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-[1.12]"
               />
 
               <p className="font-display text-base sm:text-xl font-bold rainbow-gradient-text leading-snug max-w-xl">
                 “{tagline}”
               </p>
 
-              <p className="text-base sm:text-lg text-slate-700 leading-relaxed max-w-2xl">
+              <p className="text-[15px] sm:text-lg text-slate-700 leading-snug sm:leading-relaxed max-w-2xl">
                 {t.hero.subheadline}
               </p>
 
-              <div className="grid grid-cols-2 sm:flex sm:flex-row sm:items-center gap-3 pt-1">
+              <div className="grid grid-cols-2 sm:flex sm:flex-row sm:items-center gap-3 pt-0.5 sm:pt-1">
                 <Link
                   to="/join"
                   className="group inline-flex items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 sm:px-6 py-3 text-sm sm:text-base font-semibold text-white hover:bg-slate-800 transition-all duration-150 min-h-[46px] whitespace-nowrap shadow-sm"

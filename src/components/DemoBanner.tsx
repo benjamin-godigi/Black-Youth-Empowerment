@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { Tag, WhatsappLogo } from '@phosphor-icons/react';
+import { Link } from '../context/RouterContext';
 
 const DEMO_WHATSAPP_HREF =
   'https://wa.me/27664846986?text=Sawubona%2C%20I%20saw%20the%20Black%20Youth%20Empowerment%20website%20demo%20and%20would%20like%20to%20make%20it%20official.';
@@ -19,7 +20,13 @@ export function DemoBanner() {
           <p className="text-xs sm:text-sm leading-snug text-slate-100">
             <strong className="font-bold text-amber-300">Custom Website Demo</strong> for Black Youth Empowerment —{' '}
             <span>
-              Like what you see? This website can be yours for <strong className="text-white underline decoration-amber-400 underline-offset-2">under R1,000</strong>. Get in touch to make it official!
+              Like what you see? This website can be yours for <strong className="text-white underline decoration-amber-400 underline-offset-2">under R1,000</strong>. Get in touch to make it official!{' '}
+              <Link
+                to="/demo"
+                className="font-semibold text-amber-300 underline decoration-amber-400/70 underline-offset-2 hover:text-amber-200 whitespace-nowrap"
+              >
+                Watch demo video
+              </Link>
             </span>
           </p>
         </div>

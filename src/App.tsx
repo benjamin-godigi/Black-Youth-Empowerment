@@ -17,6 +17,7 @@ import { NewsGalleryPage } from './pages/NewsGalleryPage';
 import { ContactPage } from './pages/ContactPage';
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage';
 import { ChildSafeguardingPage } from './pages/ChildSafeguardingPage';
+import { DemoVideoPage } from './pages/DemoVideoPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
 interface RouteMeta {
@@ -75,6 +76,11 @@ const ROUTE_META: Record<string, RouteMeta> = {
     description:
       'Draft child safeguarding commitment for Black Youth Empowerment in Umlazi, Durban.',
   },
+  '/demo': {
+    title: 'Interactive Demo Walkthrough | Black Youth Empowerment',
+    description:
+      'Watch the 37-second captioned product demo showing how the Black Youth Empowerment website works and how it can be customized for launch.',
+  },
 };
 
 function AppShell() {
@@ -128,6 +134,10 @@ function AppShell() {
         return <PrivacyPolicyPage />;
       case '/child-safeguarding':
         return <ChildSafeguardingPage />;
+      case '/demo':
+      case '/demo-video':
+      case '/walkthrough':
+        return <DemoVideoPage />;
       default:
         return <NotFoundPage />;
     }
