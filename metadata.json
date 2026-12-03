@@ -1,0 +1,6 @@
+{
+  "name": "Black Youth Empowerment | Umlazi, Durban",
+  "description": "Black Youth Empowerment is a community non-profit in Umlazi (U Section), Durban, founded by Miss NY Shabalala to guide, protect, and mentor young people with love, discipline, respect, and practical skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
